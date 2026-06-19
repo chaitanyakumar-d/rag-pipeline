@@ -1,0 +1,27 @@
+# Core RAG Pipeline Dependencies
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-openai==0.0.2
+
+# Vector Database
+chromadb==0.4.22
+faiss-cpu==1.7.4
+
+# Document Processing
+pypdf==3.17.4
+python-docx==1.1.0
+beautifulsoup4==4.12.2
+
+# Embeddings and LLM
+openai==1.6.1
+tiktoken==0.5.2
+sentence-transformers==2.2.2
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
+typing-extensions==4.9.0
+
+# Optional: For local LLMs
+# transformers==4.36.2
+# torch==2.1.2
